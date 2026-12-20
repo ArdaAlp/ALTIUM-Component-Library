@@ -11,6 +11,8 @@ This repository serves as a **Preferred Parts List (PPL)** to reduce design time
 The library is modularly organized by component categories. Each category contains its own source library package (`.LibPkg`), schematic symbol library (`.SchLib`), PCB footprint library (`.PcbLib`), and compiled integrated library (`.IntLib`).
 
 ```text
+├── Step Files
+│
 ├── Passives/
 │   ├── Passives.LibPkg
 │     ├── Passives.SchLib
