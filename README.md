@@ -13,24 +13,20 @@ The library is modularly organized by component categories. Each category contai
 ```text
 ├── Passives/
 │   ├── Passives.LibPkg
-│   ├── Passives.SchLib
-│   ├── Passives.PcbLib
-│   └── Project Outputs/Passives.IntLib
+│     ├── Passives.SchLib
+│     └── Passives.PcbLib
 ├── Connectors/
 │   ├── Connectors.LibPkg
-│   ├── Connectors.SchLib
-│   ├── Connectors.PcbLib
-│   └── Project Outputs/Connectors.IntLib
+│     ├── Connectors.SchLib
+│     └── Connectors.PcbLib
 ├── ICs/
 │   ├── ICs.LibPkg
-│   ├── ICs.SchLib
-│   ├── ICs.PcbLib
-│   └── Project Outputs/ICs.IntLib
+│     ├── ICs.SchLib
+│     └── ICs.PcbLib
 ├── Semiconductors/
 │   ├── Semiconductors.LibPkg
-│   ├── Semiconductors.SchLib
-│   ├── Semiconductors.PcbLib
-│   └── Project Outputs/Semiconductors.IntLib
+│     ├── Semiconductors.SchLib
+│     └── Semiconductors.PcbLib
 └── README.md
 ```
 
