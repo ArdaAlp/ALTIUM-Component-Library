@@ -14,22 +14,21 @@ The library is modularly organized by component categories. Each category contai
 ├── Step Files
 │
 ├── Passives/
-│   ├── Passives.LibPkg
+│   └── Passives.LibPkg
 │     ├── Passives.SchLib
 │     └── Passives.PcbLib
 ├── Connectors/
-│   ├── Connectors.LibPkg
+│   └── Connectors.LibPkg
 │     ├── Connectors.SchLib
 │     └── Connectors.PcbLib
 ├── ICs/
 │   ├── ICs.LibPkg
 │     ├── ICs.SchLib
 │     └── ICs.PcbLib
-├── Semiconductors/
-│   ├── Semiconductors.LibPkg
-│     ├── Semiconductors.SchLib
-│     └── Semiconductors.PcbLib
-└── README.md
+└── Semiconductors/
+    └── Semiconductors.LibPkg
+      ├── Semiconductors.SchLib
+      └── Semiconductors.PcbLib
 ```
 
 ---
